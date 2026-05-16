@@ -1,16 +1,45 @@
-## Hi there 👋
+### Hi, I'm Rachit 👋
 
-<!--
-**RachitShah1299/RachitShah1299** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Frontend Engineer based in Ahmedabad, India, with 5 years of experience building React apps for B2B SaaS products. Currently shipping AI-powered features at Coachbar, and on the side, building products with the Anthropic API.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🔭 Currently building
+
+**[TrendPilot](https://github.com/RachitShah1299/TrendPilot)** &nbsp;·&nbsp; [trendpilot.xyz](https://trendpilot.xyz)
+
+An AI-powered YouTube content studio. Pick a trending topic in your niche, and Claude turns it into a publish-ready content package (hook, outline, full script, SEO titles, thumbnail brief, tags, hashtags) in under 30 seconds.
+
+Built solo with:
+
+- React 19, TypeScript, Vite, Tailwind v4, shadcn/ui
+- Supabase (Postgres, Auth, Edge Functions)
+- Anthropic Claude API (Haiku for trend search, Sonnet for generation)
+- Lemon Squeezy for payments and subscription management
+- Google OAuth with account linking
+
+---
+
+#### 💼 At work
+
+I'm at Coachbar working on Appventory, a B2B SaaS for IT asset and spend management. My recent work:
+
+- Built the Renewal AI Agent UI, a Grok-powered tool that turns hours of manual SaaS portfolio analysis into a guided review workflow
+- Architected the frontend design system from scratch
+- Worked on the integration module connecting accounting platforms (Xero, QuickBooks, FreshBooks, MS365) and identity providers (Google Workspace, Entra ID, Okta)
+
+Before Appventory, I spent 2 years on ChannelBoost, Coachbar's Partner Relationship Management platform, where I led the frontend team to ship the Referral Program end-to-end and built a visual automation workflow engine with 15+ event triggers.
+
+---
+
+#### 🛠 Daily stack
+
+React, Next.js, TypeScript, Redux, Tailwind, Node.js, Supabase, AWS, Anthropic Claude API
+
+---
+
+#### 📫 Get in touch
+
+- Email: rachitshah1299@gmail.com
+- LinkedIn: [in/shah-rachit](https://www.linkedin.com/in/shah-rachit/)
+- Open to remote senior frontend roles, especially AI-integrated products and B2B SaaS

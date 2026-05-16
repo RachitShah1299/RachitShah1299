@@ -8,7 +8,11 @@ I'm a Frontend Engineer based in Ahmedabad, India, with 5 years of experience bu
 
 **[TrendPilot](https://github.com/RachitShah1299/TrendPilot)** &nbsp;·&nbsp; [trendpilot.xyz](https://trendpilot.xyz)
 
+![TrendPilot Preview](./trendpilot-preview.png)
+
 An AI-powered YouTube content studio. Pick a trending topic in your niche, and Claude turns it into a publish-ready content package (hook, outline, full script, SEO titles, thumbnail brief, tags, hashtags) in under 30 seconds.
+
+![TrendPilot Preview](./trendpilot-dashboard.png)
 
 Built solo with:
 
@@ -35,6 +39,12 @@ Before Appventory, I spent 2 years on ChannelBoost, Coachbar's Partner Relations
 #### 🛠 Daily stack
 
 React, Next.js, TypeScript, Redux, Tailwind, Node.js, Supabase, AWS, Anthropic Claude API
+
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-D97757?style=flat&logo=anthropic&logoColor=white)
 
 ---
 
